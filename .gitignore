@@ -124,3 +124,10 @@ _modules/*
 
 /results/
 /phpunit*.xml
+
+vendor/
+.env
+writable/logs/
+writable/cache/
+writable/session/
+writable/uploads/
